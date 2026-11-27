@@ -54,7 +54,9 @@ const ALLOWED_COMMANDS: &[&str] = &[
     "psql",
     "make",
     "tree",
-    "orchestrate"
+    "orchestrate",
+    "bun",
+    "bunx"
 ];
 
 #[derive(Debug, Clone)]
